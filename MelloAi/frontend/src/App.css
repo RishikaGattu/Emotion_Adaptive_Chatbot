@@ -1,0 +1,266 @@
+/* Base styles */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f4fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header styles */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.header img {
+  height: 64px;
+  margin-right: 1rem;
+}
+
+.header-title {
+  font-size: 2rem;
+  color: #7c3aed;
+  font-weight: bold;
+  flex: 1;
+}
+
+.header-nav {
+  display: flex;
+  gap: 1rem;
+  margin-left: auto;
+}
+
+.header-nav button {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.header-nav button:hover {
+  background: #6d28d9;
+}
+
+/* Landing page styles */
+.landing {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.landing-logo {
+  width: 180px;
+  margin-bottom: 1rem;
+}
+
+.landing-title {
+  font-size: 2.5rem;
+  color: #7c3aed;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.landing-desc {
+  color: #555;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.landing-btn {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 3rem;
+}
+
+/* Feature cards */
+.landing-features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px #e9e1f7;
+  padding: 1.5rem 2rem;
+  min-width: 220px;
+  max-width: 260px;
+  text-align: left;
+}
+
+.feature-card h3 {
+  color: #7c3aed;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card .emoji {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+/* Chat modal styles */
+.modal-bg {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(60, 0, 100, 0.18);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chatbot-modal {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 48px #bba3e6;
+  width: 700px;
+  height: 80vh;
+  max-width: 98vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: width 0.2s, height 0.2s;
+}
+
+.chatbot-header {
+  display: flex;
+  align-items: center;
+  background: #7c3aed;
+  color: #fff;
+  padding: 1.2rem 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  justify-content: space-between;
+}
+
+.chatbot-header img {
+  height: 36px;
+  margin-right: 0.5rem;
+}
+
+.chatbot-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+
+/* Chat window styles */
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem 2rem 1rem 2rem;
+  background: #f7f4fa;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.chat-input-row {
+  display: flex;
+  padding: 1.2rem 1.5rem;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.chat-input {
+  flex: 1;
+  border: 1px solid #d1c4e9;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  margin-right: 0.7rem;
+}
+
+.send-btn {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Emotion display styles */
+.emotion-box {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0.5rem 0 0.5rem 0;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #7c3aed;
+  border-radius: 0;
+}
+
+.emotion-emoji {
+  font-size: 2.5rem;
+  margin-right: 0.5rem;
+  margin-left: 0.5rem;
+}
+
+.emotion-label {
+  font-size: 1.2rem;
+  color: #7c3aed;
+  font-weight: 600;
+  margin-left: 0.2rem;
+  text-transform: capitalize;
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+  .chatbot-modal {
+    width: 98vw;
+    height: 95vh;
+    min-width: 0;
+  }
+  .chat-window {
+    padding: 1rem 0.5rem 1rem 0.5rem;
+  }
+  .chatbot-header, .chat-input-row {
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+  }
+}
+
+.yesno-btn-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.yesno-btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background: #a78bfa;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 1px 4px #e0d0f7;
+}
+.yesno-btn:hover {
+  background: #7c3aed;
+}

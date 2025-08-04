@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pygame
+langchain_ollama
+langchain
+transformers
+httpx 

@@ -1,0 +1,23 @@
+HOW TO DEPLOY:
+
+Step 1: After downloading llama2, open terminal and run this command:
+
+ollama run llama2
+
+Keep llama2 running in the background, this will allow you to run the server.
+
+Step 2: To start the server, run this command:
+
+python server.py
+
+Keep this open in a separate terminal window and keep it running for the chatbot to work. if you want to reset the server, use: CTRL+C and run the command again.
+
+Step 3: To run the website, first use this command to go to the frontend directory:
+
+cd frontend
+
+After going into the frontend directory, run this command to launch the website:
+
+npm start
+
+this should run the website and the chatbot. 
